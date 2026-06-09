@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+authors:
+  - family-names: Thomas
+    given-names: Roshan George
+    orcid: https://orcid.org/0009-0002-1175-7749
+    affiliation: WHYLD Research Division, XWHYZ
+title: "The Human Victim Defense Framework: Legal Architecture for Autonomous AI Harm"
+version: 1.0.0
+date-released: 2026-05-28
+doi: 10.5281/zenodo.20430724
+url: https://zenodo.org/records/20430724
+license: CC-BY-4.0
+keywords:
+  - autonomous AI harm
+  - AI liability
+  - model law
+  - surrogate drift liability
+  - pre-crystallization window
+  - behavioral identity continuity
+  - AI governance
